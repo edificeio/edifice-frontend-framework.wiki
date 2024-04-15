@@ -1,5 +1,3 @@
-# Installation
-
 To configure this monorepo, there are some prerequisites:
 
 ## Clone
