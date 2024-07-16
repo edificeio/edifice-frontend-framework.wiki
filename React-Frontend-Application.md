@@ -104,7 +104,7 @@ const userRights = useUserRights();
 export const useAccessStore = () => {
   const { user } = useUser();
 
-  const userRights = useUserRightsStore((state) => state.userRights);
+  const userRights = useUserRights();
 
   const hasRightToDoSomething = () => {
     const right = userRights.creator ||
