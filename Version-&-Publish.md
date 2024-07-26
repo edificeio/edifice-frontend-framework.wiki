@@ -47,7 +47,7 @@ Lerna will version, add, commit and push changes with this commit message: `chor
 ## Publish
 
 - `npx lerna publish from-git --conventional-commits --preid BRANCH --pre-dist-tag BRANCH --force-publish`
-- Replace `BRANCH` with the current targeted branch (develop, develop-<squad>)
+- Replace `BRANCH` with the current targeted branch (develop, develop-[squad])
 
 ```
 lerna notice cli v8.0.1
