@@ -2,7 +2,7 @@
 Versioning and publishing are automated via Github Actions.
 
 ## Pre-Release on `develop`
-To release any packages from a squash branch, please do as follow:
+To release any packages from a squad branch, please do as follow:
 - rebase your branch with `develop`
 - then, better to create a new PR to merge your branch into `develop`
 - if not, you can merge manually
