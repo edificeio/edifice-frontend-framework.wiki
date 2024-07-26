@@ -1,14 +1,25 @@
 # Description
 Versioning and publishing are automated via Github Actions.
 
+## Pre-Release on `develop`
+To release any packages from a squash branch, please do as follow:
+- rebase your branch with `develop`
+- then, better to create a new PR to merge your branch into `develop`
+- if not, you can merge manually
+
+## Release on `main`
+
+Once the developments have been validated on `recette-release`, you can make a PR to merge the `develop` branch into the `main` branch.
+
+## Version & Publish
 But for some reasons, if a package is not versioned or released correctly, it is possible to do it manually
 
-## Prerequisite
+### Prerequisite
 
 - `NPM_TOKEN` must be configured in one of this file: `zshrc`, `bashrc`, ...
 - The Git Workspace tree should be clean!
 
-## Version
+### Version
 
 You can follow this [link](https://lerna.js.org/docs/features/version-and-publish#versioning)
 
@@ -44,7 +55,7 @@ lerna info Assuming all packages changed
 
 Lerna will version, add, commit and push changes with this commit message: `chore(release): version & publish`
 
-## Publish
+### Publish
 
 - `npx lerna publish from-git --conventional-commits --preid BRANCH --pre-dist-tag BRANCH --force-publish`
 - Replace `BRANCH` with the current targeted branch (develop, develop-[squad])
@@ -62,8 +73,13 @@ Found 5 packages to publish:
 ? Are you sure you want to publish these packages? (ynH)
 ```
 
-If your `NPM_TOKEN` is configured correctly, Lerna will publish each package to NPM
+- If your `NPM_TOKEN` is configured correctly, Lerna will publish each package to NPM
+- If not, use `export NPM_TOKEN=` with the token inside your terminal, and do it again.
 
+⚠️ If something goes wrong, you will have to checkout all `package.json` files
 
+- ```git checkout packages```
+
+Then, retry the process to publish packages.
 
 
